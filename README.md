@@ -74,6 +74,8 @@ npm run dev
 
 Opens automatically at `http://localhost:5173` 🎉
 
+Open [https://github-profile-finder-teal-nu.vercel.app/](https://github-profile-finder-teal-nu.vercel.app/) in your browser.
+
 ## 📦 Dependencies
 
 | Package | Version | Purpose |
